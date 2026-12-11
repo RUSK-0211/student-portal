@@ -1,0 +1,12 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users/$entity",
+  "id": "5f1c3a52-0000-4000-8000-000000000001",
+  "displayName": "田中 太郎",
+  "givenName": "太郎",
+  "surname": "田中",
+  "mail": "20260001@example-school.ac.jp",
+  "userPrincipalName": "20260001@example-school.ac.jp",
+  "employeeId": "20260001",
+  "department": "システム開発科 2年",
+  "companyName": "さいたまIT・WEB専門学校"
+}

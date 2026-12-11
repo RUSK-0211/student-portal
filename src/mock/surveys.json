@@ -1,0 +1,8 @@
+{
+  "value": [
+    { "id": "s1", "courseName": "データベーススペシャリスト試験対策", "teacher": "山本 茂典", "due": "2026-11-27" },
+    { "id": "s2", "courseName": "ビジネス創出応用", "teacher": "講師A", "due": "2026-11-27" },
+    { "id": "s3", "courseName": "開発プロジェクト実習", "teacher": "QUMPAZ株式会社", "due": "2026-12-04" },
+    { "id": "s4", "courseName": "Web制作演習", "teacher": "佐藤 美咲", "due": "2026-12-04" }
+  ]
+}

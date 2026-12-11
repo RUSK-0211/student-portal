@@ -1,0 +1,102 @@
+// Phase 2 以降で使用(Phase 1 はモックJSONで動作します)
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(cuid())
+  studentNo    String   @unique
+  name         String
+  passwordHash String
+  createdAt    DateTime @default(now())
+
+  assignments          Assignment[]
+  attendanceMemos      AttendanceMemo[]
+  applications         Application[]
+  surveyAnswers        SurveyAnswer[]
+  notificationSetting  NotificationSetting?
+}
+
+// 学校(Graph/Teams)由来の課題は externalId で紐付け、手動登録は source = SELF
+model Assignment {
+  id         String           @id @default(cuid())
+  userId     String
+  externalId String?
+  title      String
+  subject    String?
+  dueDate    DateTime
+  source     AssignmentSource @default(SELF)
+  submitted  Boolean          @default(false)
+  comment    String?          @db.Text
+  createdAt  DateTime         @default(now())
+  updatedAt  DateTime         @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, dueDate])
+}
+
+enum AssignmentSource {
+  SCHOOL
+  SELF
+}
+
+model AttendanceMemo {
+  id        String   @id @default(cuid())
+  userId    String
+  courseId  String
+  memo      String   @db.Text
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, courseId])
+}
+
+model Application {
+  id        String            @id @default(cuid())
+  userId    String
+  title     String
+  reason    String?           @db.Text
+  status    ApplicationStatus @default(PENDING)
+  appliedAt DateTime          @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+enum ApplicationStatus {
+  PENDING
+  APPROVED
+  REJECTED
+  CANCELED
+}
+
+model SurveyAnswer {
+  id        String   @id @default(cuid())
+  userId    String
+  surveyId  String
+  rating    Int
+  comment   String?  @db.Text
+  answeredAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, surveyId])
+}
+
+// 「課題期限の何日前に通知するか」
+model NotificationSetting {
+  id             String  @id @default(cuid())
+  userId         String  @unique
+  // MySQL は配列型が無いため JSON で保持 (例: [1, 3, 7])
+  assignmentDays Json
+  examDays       Json
+  importantPush  Boolean @default(true)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}

@@ -1,0 +1,25 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#teams('school')/channels('announcements')/messages",
+  "value": [
+    {
+      "id": "m-001", "subject": "補講日程のお知らせ", "importance": "high", "category": "重要",
+      "createdDateTime": "2026-11-12T09:00:00Z", "lastModifiedDateTime": "2026-11-12T09:00:00Z",
+      "body": { "contentType": "text", "content": "補講の日程を更新しました。\n対象科目と時限はTeamsで確認してください。" }
+    },
+    {
+      "id": "m-002", "subject": "図書室の開館時間について", "importance": "normal", "category": "施設",
+      "createdDateTime": "2026-11-10T09:00:00Z", "lastModifiedDateTime": "2026-11-10T09:00:00Z",
+      "body": { "contentType": "text", "content": "11月より平日の開館時間が 9:00〜19:00 になります。\n土曜日は休館です。" }
+    },
+    {
+      "id": "m-003", "subject": "学園祭の準備スケジュール", "importance": "normal", "category": "学校行事",
+      "createdDateTime": "2026-11-06T09:00:00Z", "lastModifiedDateTime": "2026-11-06T09:00:00Z",
+      "body": { "contentType": "text", "content": "学園祭は11/21〜11/22に開催します。\n準備は各クラスのリーダーの指示に従ってください。" }
+    },
+    {
+      "id": "m-004", "subject": "履修登録の変更期間", "importance": "normal", "category": "手続き",
+      "createdDateTime": "2026-11-02T09:00:00Z", "lastModifiedDateTime": "2026-11-02T09:00:00Z",
+      "body": { "contentType": "text", "content": "履修登録の変更は11/9(月)までに教務課へ申請してください。" }
+    }
+  ]
+}

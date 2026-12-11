@@ -1,0 +1,29 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users('me')/todo/lists('school')/tasks",
+  "value": [
+    {
+      "id": "t-001", "title": "ER図作成", "status": "notStarted", "importance": "high",
+      "categories": ["school"], "subjectName": "DB演習",
+      "dueDateTime": { "dateTime": "2026-11-20T23:59:00", "timeZone": "Asia/Tokyo" },
+      "body": { "contentType": "text", "content": "3種類以上のエンティティを含める" }
+    },
+    {
+      "id": "t-002", "title": "レポート第3回", "status": "notStarted", "importance": "normal",
+      "categories": ["self"], "subjectName": "英語",
+      "dueDateTime": { "dateTime": "2026-11-23T23:59:00", "timeZone": "Asia/Tokyo" },
+      "body": { "contentType": "text", "content": "参考文献を3件以上" }
+    },
+    {
+      "id": "t-003", "title": "小テスト復習プリント", "status": "completed", "importance": "normal",
+      "categories": ["school"], "subjectName": "数学",
+      "dueDateTime": { "dateTime": "2026-11-16T23:59:00", "timeZone": "Asia/Tokyo" },
+      "body": { "contentType": "text", "content": "" }
+    },
+    {
+      "id": "t-004", "title": "Webサイト制作 中間提出", "status": "notStarted", "importance": "normal",
+      "categories": ["school"], "subjectName": "Web制作演習",
+      "dueDateTime": { "dateTime": "2026-11-30T23:59:00", "timeZone": "Asia/Tokyo" },
+      "body": { "contentType": "text", "content": "トップページと2ページ以上" }
+    }
+  ]
+}

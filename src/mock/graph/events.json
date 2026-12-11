@@ -1,0 +1,47 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#users('me')/events",
+  "value": [
+    {
+      "id": "ev-001", "subject": "資格試験の勉強", "categories": ["personal"],
+      "start": { "dateTime": "2026-11-05T17:00:00", "timeZone": "Asia/Tokyo" },
+      "end": { "dateTime": "2026-11-05T18:00:00", "timeZone": "Asia/Tokyo" },
+      "location": { "displayName": "自習" }
+    },
+    {
+      "id": "ev-002", "subject": "資格試験の勉強", "categories": ["personal"],
+      "start": { "dateTime": "2026-11-18T17:00:00", "timeZone": "Asia/Tokyo" },
+      "end": { "dateTime": "2026-11-18T18:00:00", "timeZone": "Asia/Tokyo" },
+      "location": { "displayName": "自習" }
+    },
+    {
+      "id": "ev-003", "subject": "学園祭", "categories": ["school"],
+      "start": { "dateTime": "2026-11-21T09:00:00", "timeZone": "Asia/Tokyo" },
+      "end": { "dateTime": "2026-11-22T17:00:00", "timeZone": "Asia/Tokyo" },
+      "location": { "displayName": "本校舎" }
+    },
+    {
+      "id": "ev-004", "subject": "企業説明会(就職ガイダンス)", "categories": ["school"],
+      "start": { "dateTime": "2026-11-26T13:10:00", "timeZone": "Asia/Tokyo" },
+      "end": { "dateTime": "2026-11-26T14:40:00", "timeZone": "Asia/Tokyo" },
+      "location": { "displayName": "大教室" }
+    },
+    {
+      "id": "ev-005", "subject": "補講(データベース概論)", "categories": ["school"],
+      "start": { "dateTime": "2026-11-28T10:00:00", "timeZone": "Asia/Tokyo" },
+      "end": { "dateTime": "2026-11-28T11:30:00", "timeZone": "Asia/Tokyo" },
+      "location": { "displayName": "402教室" }
+    },
+    {
+      "id": "ev-006", "subject": "冬季休業 開始", "categories": ["school"],
+      "start": { "dateTime": "2026-12-25T00:00:00", "timeZone": "Asia/Tokyo" },
+      "end": { "dateTime": "2026-12-25T23:59:00", "timeZone": "Asia/Tokyo" },
+      "location": { "displayName": "" }
+    },
+    {
+      "id": "ev-007", "subject": "インターンシップ面談", "categories": ["personal"],
+      "start": { "dateTime": "2026-11-12T15:00:00", "timeZone": "Asia/Tokyo" },
+      "end": { "dateTime": "2026-11-12T16:00:00", "timeZone": "Asia/Tokyo" },
+      "location": { "displayName": "オンライン" }
+    }
+  ]
+}

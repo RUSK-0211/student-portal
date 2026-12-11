@@ -1,0 +1,9 @@
+{
+  "value": [
+    { "id": "r1", "name": "401教室", "slots": ["class", "class", "free", "free", "free"] },
+    { "id": "r2", "name": "402教室", "slots": ["class", "class", "class", "class", "free"] },
+    { "id": "r3", "name": "403教室", "slots": ["free", "free", "free", "free", "free"] },
+    { "id": "r4", "name": "404教室", "slots": ["free", "free", "class", "free", "free"] },
+    { "id": "r5", "name": "自習室", "slots": ["free", "free", "free", "free", "free"] }
+  ]
+}

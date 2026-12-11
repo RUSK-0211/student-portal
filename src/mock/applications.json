@@ -1,0 +1,10 @@
+{
+  "value": [
+    { "id": "a1", "title": "公欠届", "date": "2026-11-27", "status": "approved", "reason": "就職活動(企業説明会)のため" },
+    { "id": "a2", "title": "再試験願", "date": "2026-11-27", "status": "approved", "reason": "体調不良により前期試験を欠席" },
+    { "id": "a3", "title": "証明書発行", "date": "2026-11-27", "status": "approved", "reason": "在学証明書 1通" },
+    { "id": "a4", "title": "住所変更届", "date": "2026-11-27", "status": "approved", "reason": "引っ越しのため" },
+    { "id": "a5", "title": "通学定期申請", "date": "2026-11-20", "status": "pending", "reason": "経路変更" },
+    { "id": "a6", "title": "欠席届", "date": "2026-11-10", "status": "rejected", "reason": "理由の記載不足" }
+  ]
+}

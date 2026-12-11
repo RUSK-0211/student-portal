@@ -1,0 +1,15 @@
+{
+  "@odata.context": "https://graph.microsoft.com/v1.0/$metadata#education/me/classes",
+  "value": [
+    { "id": "c1", "displayName": "データベーススペシャリスト試験対策", "teachers": [{ "displayName": "山本 茂典" }], "credits": 2, "totalClasses": 16, "absences": 0, "grade": null, "schedule": { "dayOfWeek": "tuesday", "periods": [1, 2], "room": "401教室" } },
+    { "id": "c2", "displayName": "ビジネス創出応用", "teachers": [{ "displayName": "講師A" }], "credits": 2, "totalClasses": 20, "absences": 2, "grade": null, "schedule": { "dayOfWeek": "thursday", "periods": [1, 2], "room": "403教室" } },
+    { "id": "c3", "displayName": "開発プロジェクト実習", "teachers": [{ "displayName": "QUMPAZ株式会社" }], "credits": 2, "totalClasses": 20, "absences": 2, "grade": null, "schedule": { "dayOfWeek": "monday", "periods": [1, 2], "room": "402教室" } },
+    { "id": "c4", "displayName": "応用情報技術者試験対策Ⅱ", "teachers": [{ "displayName": "講師B" }], "credits": 4, "totalClasses": 24, "absences": 3, "grade": null, "schedule": { "dayOfWeek": "monday", "periods": [3, 4], "room": "402教室" } },
+    { "id": "c5", "displayName": "Web制作演習", "teachers": [{ "displayName": "佐藤 美咲" }], "credits": 2, "totalClasses": 16, "absences": 1, "grade": null, "schedule": { "dayOfWeek": "wednesday", "periods": [1], "room": "402教室" } },
+    { "id": "c6", "displayName": "プログラミング基礎", "teachers": [{ "displayName": "鈴木 健" }], "credits": 2, "totalClasses": 16, "absences": 2, "grade": null, "schedule": { "dayOfWeek": "wednesday", "periods": [2], "room": "402教室" } },
+    { "id": "c7", "displayName": "データベース概論", "teachers": [{ "displayName": "高橋 直人" }], "credits": 2, "totalClasses": 12, "absences": 1, "grade": null, "schedule": { "dayOfWeek": "wednesday", "periods": [3], "room": "402教室" } },
+    { "id": "c8", "displayName": "デザイン基礎", "teachers": [{ "displayName": "伊藤 沙織" }], "credits": 2, "totalClasses": 12, "absences": 1, "grade": null, "schedule": { "dayOfWeek": "wednesday", "periods": [4], "room": "402教室" } },
+    { "id": "c9", "displayName": "英語", "teachers": [{ "displayName": "日本 英美" }], "credits": 2, "totalClasses": 8, "absences": 1, "grade": null, "schedule": { "dayOfWeek": "tuesday", "periods": [3], "room": "404教室" } },
+    { "id": "c10", "displayName": "数学", "teachers": [{ "displayName": "渡辺 一郎" }], "credits": 2, "totalClasses": 8, "absences": 1, "grade": null, "schedule": { "dayOfWeek": "friday", "periods": [1], "room": "404教室" } }
+  ]
+}
