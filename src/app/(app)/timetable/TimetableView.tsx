@@ -94,7 +94,7 @@ export function TimetableView({ courses, today }: { courses: Course[]; today: st
             </p>
           </div>
         ) : (
-          <p className="text-[14px] font-bold text-sub2">押すと詳細な授業名が出る</p>
+          <p className="text-[14px] font-bold text-sub2">科目を選択すると、詳細が表示されます。</p>
         )}
       </section>
     </div>
