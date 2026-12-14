@@ -62,6 +62,7 @@ export function LoginForm() {
         {pending ? "ログイン中…" : "ログイン"}
       </button>
       <p className="mt-3 text-center text-[11px] text-sub">デモ用アカウント: 20260001 / demo1234</p>
+      <p className="mt-3 text-center text-[11px] text-sub">あらかじめ入力されているのでログインボタンを押してください</p>
     </form>
   );
 }
