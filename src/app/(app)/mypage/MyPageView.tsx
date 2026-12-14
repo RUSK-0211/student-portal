@@ -129,7 +129,7 @@ export function MyPageView({ me }: { me: Me }) {
           <p className="mt-1 text-[11px] opacity-60">{me.department}</p>
           <p className="mt-6 text-[22px] font-bold">{me.name}</p>
           <p className="mt-1 text-[14px] tracking-widest">{me.studentNo}</p>
-          <p className="mt-6 text-[10px] opacity-60">※ プロトタイプ表示です</p>
+          <p className="mt-6 text-[10px] opacity-60">※ プロトタイプ</p>
         </div>
       </Sheet>
 
@@ -149,7 +149,7 @@ export function MyPageView({ me }: { me: Me }) {
       </Sheet>
 
       <Sheet open={sheet === "password"} title="パスワード再設定" onClose={() => setSheet(null)}>
-        <p className="text-[14px] leading-6 text-navy">パスワードの再設定は、プロトタイプ(Phase 1)では未実装です。本実装では学校のアカウント管理と連携して再設定メールを送信します。</p>
+        <p className="text-[14px] leading-6 text-navy">パスワードの再設定は、プロトタイプでは未実装です。本実装では学校のアカウント管理と連携して再設定メールを送信します。</p>
       </Sheet>
     </div>
   );
