@@ -33,18 +33,18 @@ export function InfoView({ notices, assignments }: { notices: Notice[]; assignme
       sub: "試験日程と対象科目を確認",
     },
     {
-      href: "/assignments",
-      title: "課題管理",
-      Icon: SquareCheckBig,
-      headline: `未提出の課題 ${unsubmitted}件`,
-      sub: "期限が近い課題を確認",
-    },
-    {
       href: "/info/detail?tab=rooms",
       title: "教室使用状況",
       Icon: DoorClosed,
       headline: "教室ごとの利用予定",
       sub: "授業・自習で使える教室を確認",
+    },
+    {
+      href: "/assignments",
+      title: "課題管理",
+      Icon: SquareCheckBig,
+      headline: `未提出の課題 ${unsubmitted}件`,
+      sub: "期限が近い課題を確認",
     },
   ];
 
